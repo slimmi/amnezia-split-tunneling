@@ -1,0 +1,21 @@
+{
+  "name": "amnezia-split",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "amnezia-split": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "build:ru": "node ./src/cli.js build ru-direct",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "adm-zip": "0.5.16",
+    "commander": "12.1.0",
+    "yaml": "2.9.0"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

@@ -1,0 +1,21 @@
+profiles:
+  ru-direct:
+    description: "RU and local/private networks bypass VPN"
+    mode: bypass-vpn
+    include:
+      - geoip:ru
+      - geoip:private
+
+sources:
+  geoip:
+    provider: maxmind
+    fallbackProvider: ipdeny
+    maxmind:
+      cacheTtlHours: 168
+    ipdeny:
+      aggregated: true
+      cacheTtlHours: 24
+  url:
+    cacheTtlHours: 24
+  dns:
+    cacheTtlHours: 1
