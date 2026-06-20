@@ -1,6 +1,6 @@
 [English](README.md) | **Русский**
 
-# amnezia-split
+# Amnezia .RU без VPN
 
 CLI-утилита на Node.js для генерации `ip-list.json`, который можно использовать в Amnezia VPN для раздельной маршрутизации трафика.
 
