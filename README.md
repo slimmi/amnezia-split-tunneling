@@ -2,6 +2,10 @@
 
 # Amnezia Split Tunneling
 
+## TL;DR
+
+[Download the ready-to-use RU direct IP list](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.0.0/amnezia-ru-direct.ip-list.json)
+
 A Node.js CLI that generates an `ip-list.json` file for AmneziaVPN split tunneling.
 
 The default `ru-direct` profile combines Russian IPv4 networks from MaxMind GeoLite2 with local networks. IPdeny is used as a fallback. The generated list is intended to route this traffic outside the VPN tunnel.

@@ -2,6 +2,10 @@
 
 # Amnezia .RU без VPN
 
+## TL;DR
+
+[Скачать готовый список Amnezia .RU без VPN](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.0.0/amnezia-ru-direct.ip-list.json)
+
 CLI-утилита на Node.js для генерации `ip-list.json`, который можно использовать в Amnezia VPN для раздельной маршрутизации трафика.
 
 По умолчанию профиль `ru-direct` объединяет российские IPv4-подсети из MaxMind GeoLite2 с локальными подсетями. IPdeny используется как резервный источник. Полученный список предназначен для направления этого трафика в обход VPN.
