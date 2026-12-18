@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-[Download the ready-to-use RU direct IP list](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.0.0/amnezia-ru-direct.ip-list.json)
+[Download the ready-to-use RU direct IP list](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.1/amnezia-ru-direct.ip-list.json)
 
 A Node.js CLI that generates an `ip-list.json` file for AmneziaVPN split tunneling.
 

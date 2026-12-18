@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-[Скачать готовый список Amnezia .RU без VPN](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.0.0/amnezia-ru-direct.ip-list.json)
+[Скачать готовый список Amnezia .RU без VPN](https://github.com/slimmi/amnezia-split-tunneling/releases/download/v1.1/amnezia-ru-direct.ip-list.json)
 
 CLI-утилита на Node.js для генерации `ip-list.json`, который можно использовать в Amnezia VPN для раздельной маршрутизации трафика.
 
